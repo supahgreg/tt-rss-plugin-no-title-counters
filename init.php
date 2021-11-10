@@ -1,6 +1,5 @@
 <?php
 class No_Title_Counters extends Plugin {
-	private $host;
 
 	function about() {
 		return array(null,
@@ -9,7 +8,6 @@ class No_Title_Counters extends Plugin {
 	}
 
 	function init($host) {
-		$this->host = $host;
 
 	}
 
